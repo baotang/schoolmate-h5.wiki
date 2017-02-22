@@ -1,11 +1,13 @@
 # 注册登录
+
 1. 同学姓名
-* 获取
+
+*  获取
 
 ```
 [post]/index.php/Regverify/getRandomName
 ```
-请求参数
+> 请求参数
 
 ```javascript
 prop: {
@@ -14,13 +16,13 @@ prop: {
   department: '人力资源部'
 }
 ```
-校验
+* 校验
 
 ```
 [post]/index.php/Regverify/verifyRandName
 ```
 
-请求参数
+> 请求参数
 
 ```
 prop: {
@@ -29,13 +31,14 @@ prop: {
     namestr: 'name1,name2,name3'
 }
 ```
+
 2. 短信验证码
 
 * 获取
 ```
 [post]/index.php/Regverify/getCode
 ```
-请求参数
+> 请求参数
 
 ```
 prop: {
@@ -46,7 +49,7 @@ prop: {
 ```
 [post]/index.php/Regverify/verify
 ```
-请求参数
+> 请求参数
 
 ```
 prop: {
@@ -59,7 +62,7 @@ prop: {
 ```
 [post]/index.php/Profile/upProfile
 ```
-请求参数
+> 请求参数
 
 ```
 prop:{
